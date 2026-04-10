@@ -68,17 +68,6 @@ function App() {
               ))}
             </div>
           </section>
-
-          <section className="mt-auto bg-yellow-50 p-4 rounded-xl border border-yellow-200">
-            <h3 className="font-bold text-yellow-800 italic">
-              ¿Sabías que...?
-            </h3>
-            <ul className="text-xs text-yellow-900 mt-2 space-y-1">
-              <li>• Caras: {GEOMETRY_DATA[figura].info.caras}</li>
-              <li>• Vértices: {GEOMETRY_DATA[figura].info.vertices}</li>
-              <li>• Aristas: {GEOMETRY_DATA[figura].info.aristas}</li>
-            </ul>
-          </section>
         </aside>
 
         <main className="flex-1 relative bg-gray-900">
